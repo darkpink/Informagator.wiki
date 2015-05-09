@@ -1,11 +1,16 @@
 Welcome to the Informagator wiki!
 
-Yay! It's alive!
+Informagator is yet another interface engine.  The story is humorous: I enthusiastically/naively joined a Biztalk team.  My reaction after about a month is this project.  Yep, I hated the Biztalk platform so bad that I decided to write my own.
 
-Real quick - Informagator isn't some joke.  This is something that is useful to anyone/company that needs a quick and functional interface engine.  The story is humorous: I enthusiastically/naively joined a Biztalk team.  My reaction after about a week is this project.  Informagator is for custom interfaces, i.e. integrations where the message formats aren't pre-baked/well-defined.  Biztalk is ok (I suppose) in the golden world where all interfaces adhere to some common standard, preferably xml based.  But in my experience, that just doesn't happen.  EVER.  Forget the silly pipe dream of "no developer needed."  Pick a simple, open source platform like Informagator and save a big chunk of cash (just in case cash matters to your company...)
+Informagator is for developers.  The idea is that you're probably going to have to hire a software developer anyway, so why not give them the tools they're best at using?  Like, you know, a development platform!  The whole idea of hiring a non-developer for a programming job has just never worked out in my experience.  Drag-and-drop mappers and workflow editors, the idea that production users will modify the rules, it all sounds interesting but it doesn't work out.  Maybe in the golden world where all interfaces adhere to some common standard, and they *ACTUALLY* adhere to the standard, well then maybe.  But in my experience, it just doesn't happen.  Ever.
 
-If you're thinking about BizTalk, Fusion, Cloverleaf, WebSphere, this is a potential "Alternative."
+Informagator's primary goals are:
+-Rapid integrations development using .NET
+-Thorough tracking and error logging/reporting
+-Maximize production uptime with near-instantaneous deployments and rollbacks
+-Flexible/Extensible API.  Integrations are unpredictable, and Informagator is ready for that.
+-Scalable architecture.  If you need a thousand processes on a hundreds of machines, no problem.
 
-Informagator's current status is probably "Functional Prototype" right now.  Architecture is stable, feature set is converging, details are still evolving.
+Informagator's status is probably "Functional Prototype" right now.  Architecture is stable, feature set is converging, details are still evolving.  I expect to have it ready for beta testing by the end of 2015.
 
 More to come...
