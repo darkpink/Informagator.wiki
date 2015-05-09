@@ -9,7 +9,7 @@ Informagator's primary goals are:
 -Thorough tracking and error logging/reporting  
 -Maximize production uptime with near-instantaneous deployments and rollbacks  
 -Flexible/Extensible API.  Integrations are unpredictable, and Informagator is ready for that.  
--Scalable architecture.  If you need a thousand processes on a hundreds of machines, no problem.  
+-Scalable architecture.  If you need a thousand processes on a hundred machines, no problem.  
 
 Informagator's status is probably "Functional Prototype" right now.  Architecture is stable, feature set is converging, details are still evolving.  I expect to have it ready for beta testing by the end of 2015.
 
